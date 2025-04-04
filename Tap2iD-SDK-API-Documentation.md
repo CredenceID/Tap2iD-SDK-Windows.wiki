@@ -6,6 +6,8 @@ The Tap2iD SDK is based on the ISO/IEC 18013-5:2021 standard which establishes a
 
 #### Step 1: SDK Initialization 
 
+You need to initialize SDK before doing any mdoc verification.
+
 ```cs
 
 /// <summary>
@@ -53,15 +55,66 @@ public class InitSdkResultListener
 ```
 
 #### Step 2: Verify MDoc
- * Function to verify Mdoc using the provided engagement configuration
- * @param MdocConfig Configuration object that encapsulates settings for engagement features, such as QR code and NFC configurations
- * @param State listener to provide updates for success and failure of each stage of mDL
 
- Task<Tap2iDResult> VerifyMdocAsync(MdocConfig mdocConfig, DelegateVerifyState State);
+After initialisation, you can call the VerifyMDocAsync method 
 
-<br>
+```cs
+/// <summary>
+/// Verifies the mDoc in a single-step process, handling engagement, connection, and data retrieval.
+/// </summary>
+/// <param name="mdocConfig">Configuration with engagement string and Engagement Mode</param>
+/// <param name="State">State of the Mdoc verify process</param>
+/// <returns> Tap2iDResult containing the error code and the Identity data.</returns>
+public Task<Tap2iDResult> VerifyMdocAsync(MdocConfig mdocConfig, DelegateVerifyState State);
+```
+Here parameter description:
 
-| Parameter                    | Description   |
-| ---------------------------  | ------------- |
-| mdocConfig| class MdocConfig( <br>  string DeviceEngagementString = "", <br>  DeviceEngagementMode EngagementMode { get; set; } = DeviceEngagementMode.Ble, <br> ) |
-| State| OnVerifyState onVerifyState |
+```cs
+public class MdocConfig
+{
+    /// <summary>
+    /// Gets or sets the device engagement string.
+    /// This string is used for establishing a connection with the mDoc system.
+    /// </summary>
+    public string DeviceEngagementString { get; set; } = "";
+
+    /// <summary>
+    /// Gets or sets the device engagement mode.
+    /// Specifies the mode of engagement, such as QR Code or NFC.
+    /// </summary>
+    public DeviceEngagementMode EngagementMode { get; set; } = DeviceEngagementMode.QrCode;
+
+    /// <summary>
+    /// Gets or sets the BLE (Bluetooth Low Energy) write option.Write or Write without response.
+    /// </summary>
+    public BleWriteOption BleWriteOption { get; set; } = BleWriteOption.Write;
+
+    /// <summary>
+    /// Gets or sets the NFC device engagement timeout in seconds.
+    /// Specifies the maximum time to wait for NFC-based engagement before timing out.
+    /// </summary
+    public int NfcDeviceEngagementTimeout { get; set; } = 30;
+}
+
+public delegate void OnVerifyState(VerifyState verifyState);
+
+public class DelegateVerifyState
+{
+    public OnVerifyState? OnVerifyState { get; set; }
+}
+
+public enum VerifyState
+{
+    Unknown,
+    DeviceEngagementStarted,
+    DeviceEngagementEnded,
+    DeviceConnectionStarted,
+    DeviceConnectionEnded,
+    UserConsentStarted,
+    UserConsentEnded,
+    DataTransferStarted,
+    DataTransferEnded,
+    DataValidationStarted,
+    DataValidationEnded,
+}
+```
