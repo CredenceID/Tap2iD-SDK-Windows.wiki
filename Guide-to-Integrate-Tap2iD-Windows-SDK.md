@@ -50,6 +50,8 @@ Add the nuget package in reference of your project
 
 The following package should automatically be downloaded:
  - BluetoothWinUI.x.x.x.nupkg
+ - BluetoothBumble.x.x.x.nupkg
+ - Tap2idBluetoothCommon.x.x.x.nupkg
  - Logging.x.x.x.nupkg
 
 
