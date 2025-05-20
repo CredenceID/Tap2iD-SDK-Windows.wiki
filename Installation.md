@@ -11,9 +11,6 @@
 
 <img width="709" alt="3" src="https://github.com/user-attachments/assets/38e39e95-015e-4a9f-88b9-165572567cdb" />
 
-
-![4](https://github.com/user-attachments/assets/156bb016-d075-4ca3-a67f-caa803db7d79)
-
    ![Installer Launch](https://github.com/user-attachments/assets/cf16e32a-482f-4909-be24-0fff6d31a51f)
 
 3. **Select Bluetooth Device for MDL Transaction**
