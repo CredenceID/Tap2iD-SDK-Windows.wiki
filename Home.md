@@ -4,7 +4,7 @@ Welcome to the official Tap2iD SDK documentation. This resource is designed to g
 
 ## Getting Started
 
-### 1. [Onboarding with CredenceID](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Register-on-Verify-with-Credence-Portal)
+### 1. [Onboarding with Credence ID](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Register-on-Verify-with-Credence-Portal)
 Begin your journey by setting up your account with CredenceID. This section provides a step-by-step guide to creating your account, and accessing analytics and transactions and generating license for the SDK.
 
 ### 2. [Generating Your License Key](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Generate-License-Key)
