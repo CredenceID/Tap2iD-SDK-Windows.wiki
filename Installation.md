@@ -27,8 +27,7 @@
 <img width="885" alt="8" src="https://github.com/user-attachments/assets/6563dd63-65c3-4aae-8486-5e7defbf01fc" />
 
 
-3. **Select Bluetooth Device for MDL Transaction*
-*
+3. **Select Bluetooth Device for MDL Transaction**
    - When prompted, choose the Bluetooth device you want to use for the MDL transaction. Enter `1` and press **Enter**.
 
    ![Device Selection](https://github.com/user-attachments/assets/f2cda442-6853-4b60-88b0-261b0f332d2a)
@@ -42,5 +41,6 @@
    ![Installation Completion](https://github.com/user-attachments/assets/1e888ce4-f97e-40bf-a499-bed39b0e06d8)
 
 5. **Troubleshooting**
+   - If prompted, install .NET to proceed.
    - If you encounter any errors during the installation process, please contact **Credence ID support** and provide them with the log file `Tap2ID.log`, which is located in `C:\Program Files (x86)\Tap2IdWinSDKInstaller`.
 
