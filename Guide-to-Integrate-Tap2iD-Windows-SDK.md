@@ -37,7 +37,9 @@ settings.xml
 </settings>
 ```
 
-### Step 2: Launch a new or existing windows application in which Windows SDK needs to be integrated
+### Step 2: 
+
+Launch a new or existing windows application in which Windows SDK needs to be integrated
 
 Right Click on the project and select "Manage NuGet Packages"
 
