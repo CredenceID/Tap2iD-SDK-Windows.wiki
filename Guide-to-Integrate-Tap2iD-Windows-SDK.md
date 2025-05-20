@@ -49,8 +49,10 @@ Click on the Settings option
 
 <img width="1062" alt="Screenshot 2025-05-19 at 11 41 51 PM" src="https://github.com/user-attachments/assets/ab9bce44-e87b-4c81-8e34-0a745000eeaa" />
 
+
 Click on "+" button
 Configure the NuGet package source in your project adding the path https://nexus.credenceid.com/repository/tap2id-sdk-nuget/.
+
 Make sure to select "Nuget.org" and "Microsoft Visual Studio Offline" Packages as per the screenshot below:
 
 ![2](https://github.com/user-attachments/assets/c0e0abcb-16f0-41de-b334-4822f56891df)
