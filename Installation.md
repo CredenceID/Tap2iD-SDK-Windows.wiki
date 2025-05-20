@@ -5,10 +5,12 @@
 [Tap2iD-Installer](https://credenceid.box.com/s/lftghcrdv1nhq9ehmktqwhwcnmo0tv2r)
 
 3. **Launch the Tap2IdWinSDK Installer**
-   - Open the `Tap2IdWinSdkInstaller` and click on **Install** to begin the installation process.
+   - Double click on the installer to begin the installation process.
+   - Click on "More info"
     
 <img width="845" alt="2" src="https://github.com/user-attachments/assets/15d7983b-9169-45cf-897b-6110337d366f" />
 
+  - Click on "Run anyway" and "Yes"
 <img width="709" alt="3" src="https://github.com/user-attachments/assets/38e39e95-015e-4a9f-88b9-165572567cdb" />
 
    ![Installer Launch](https://github.com/user-attachments/assets/cf16e32a-482f-4909-be24-0fff6d31a51f)
