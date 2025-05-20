@@ -32,6 +32,9 @@
    - When prompted, choose the Bluetooth device you want to use for the MDL transaction. Enter `1` and press **Enter**.
 
    ![Device Selection](https://github.com/user-attachments/assets/f2cda442-6853-4b60-88b0-261b0f332d2a)
+<img width="749" alt="13" src="https://github.com/user-attachments/assets/247a8ae1-2a98-40a8-b00f-43a24bae396d" />
+
+
 
 4. **Complete Installation**
    - The installer will proceed with the installation of the necessary drivers and the `Tap2IDSample` application. The application should start automatically once the installation is complete.
