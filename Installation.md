@@ -13,9 +13,21 @@
   - Click on "Run anyway" and "Yes"
 <img width="709" alt="3" src="https://github.com/user-attachments/assets/38e39e95-015e-4a9f-88b9-165572567cdb" />
 
-   ![Installer Launch](https://github.com/user-attachments/assets/cf16e32a-482f-4909-be24-0fff6d31a51f)
+  -  Do not change the file location and  Click on "Next" button
+<img width="728" alt="5" src="https://github.com/user-attachments/assets/3f3d15c3-4487-43d7-a144-ef725d9a558e" />
 
-3. **Select Bluetooth Device for MDL Transaction**
+  - Click on "Install"
+
+<img width="738" alt="6" src="https://github.com/user-attachments/assets/f62215a5-1453-4496-ba30-9f8e3886681f" />
+
+<img width="732" alt="7" src="https://github.com/user-attachments/assets/ab9f50d1-8be5-491f-99c3-64bc77073799" />
+
+  - Wait Till Python installation is complete
+<img width="885" alt="8" src="https://github.com/user-attachments/assets/6563dd63-65c3-4aae-8486-5e7defbf01fc" />
+
+
+3. **Select Bluetooth Device for MDL Transaction*
+*
    - When prompted, choose the Bluetooth device you want to use for the MDL transaction. Enter `1` and press **Enter**.
 
    ![Device Selection](https://github.com/user-attachments/assets/f2cda442-6853-4b60-88b0-261b0f332d2a)
