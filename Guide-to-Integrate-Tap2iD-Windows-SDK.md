@@ -39,7 +39,17 @@ settings.xml
 
 ### Step 2: Launch a new or existing windows application in which Windows SDK needs to be integrated
 
+Right Click on the project and select "Manage NuGet Packages"
 
+![1](https://github.com/user-attachments/assets/912701f5-bcf6-4bf2-9dc5-3e2e5e9308da)
+
+Click on the Settings option
+
+<img width="1062" alt="Screenshot 2025-05-19 at 11 41 51 PM" src="https://github.com/user-attachments/assets/ab9bce44-e87b-4c81-8e34-0a745000eeaa" />
+
+Click on "+" button
+
+<img width="630" alt="Screenshot 2025-05-19 at 11 42 56 PM" src="https://github.com/user-attachments/assets/a9e05231-b4d2-40dc-8fc6-ab3c8994e329" />
 
 ### Step 2 : Configure Nexus Repository in Visual Studio
 
