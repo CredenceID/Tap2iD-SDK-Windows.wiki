@@ -37,6 +37,10 @@ settings.xml
 </settings>
 ```
 
+### Step 2: Launch a new or existing windows application in which Windows SDK needs to be integrated
+
+
+
 ### Step 2 : Configure Nexus Repository in Visual Studio
 
 Configure the NuGet package source in your project adding the path https://nexus.credenceid.com/repository/tap2id-sdk-nuget/ : 
