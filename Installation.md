@@ -22,7 +22,8 @@
 
 <img width="732" alt="7" src="https://github.com/user-attachments/assets/ab9f50d1-8be5-491f-99c3-64bc77073799" />
 
-  - Wait Till Python installation is complete
+  - Wait till Python installation is complete
+
 <img width="885" alt="8" src="https://github.com/user-attachments/assets/6563dd63-65c3-4aae-8486-5e7defbf01fc" />
 
 
