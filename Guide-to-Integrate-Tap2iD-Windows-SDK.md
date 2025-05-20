@@ -1,6 +1,6 @@
 ## Prerequisites
 
-- **Visual Studio**: 2022
+- **Visual Studio**: 2022 (https://visualstudio.microsoft.com/downloads/)
 - **Minimum Framework**** : Net8.0
 - **Minimum OS Version** : Windows 11
 
@@ -8,7 +8,7 @@
 
 Add the Nexus repository to the settings.xml file of your maven local repository.
 
-You can create it if it does not exist, you will need to add it in <User>\.m2\settings.xml
+You can create it if it does not exist, you will need to add it in Users\<User>\.m2\settings.xml
 
 settings.xml
 
