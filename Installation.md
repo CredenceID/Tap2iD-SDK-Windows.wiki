@@ -1,3 +1,46 @@
+# Prerequisites
+
+Before proceeding with the installation of the SDK and MSIX application, ensure that **Developer Mode** is enabled on your Windows machine. This is required to allow sideloading and debugging of applications.
+
+## 🧰 Enable Developer Mode
+
+### On Windows 10
+
+1. **Open Settings**:
+   - Press `Win + I` or click the **Start** menu and select **Settings**.
+
+2. **Go to Update & Security**:
+   - Click on **Update & Security**.
+
+3. **Open For Developers**:
+   - In the left pane, click **For developers**.
+
+4. **Enable Developer Mode**:
+   - Under "Use developer features", select **Developer mode**.
+   - Click **Yes** when prompted to confirm.
+
+### On Windows 11
+
+1. **Open Settings**:
+   - Press `Win + I` or click **Start > Settings**.
+
+2. **Navigate to Privacy & Security**:
+   - In the left menu, click **Privacy & security**.
+
+3. **Select For Developers**:
+   - Scroll down and click **For developers** under the "Security" section.
+
+4. **Turn on Developer Mode**:
+   - Toggle the **Developer Mode** switch to **On**.
+   - Confirm when prompted.
+
+> ⚠️ Enabling Developer Mode allows your device to install apps from any source and is necessary for development and testing purposes.
+
+---
+
+# Installation
+
+
 1. **Connect Your Dongle via Bluetooth**
    - Ensure your Bluetooth dongle is properly connected to your computer.
 
