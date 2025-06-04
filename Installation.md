@@ -1,6 +1,7 @@
 # Prerequisites
 
-Before proceeding with the installation of the SDK and MSIX application, ensure that **Developer Mode** is enabled on your Windows machine. This is required to allow sideloading and debugging of applications.
+1. Before proceeding with the installation of the SDK and MSIX application, ensure that **Developer Mode** is enabled on your Windows machine. This is required to allow sideloading and debugging of applications.
+2. 
 
 ## 🧰 Enable Developer Mode
 
