@@ -45,10 +45,19 @@
 1. **Connect Your Dongle via Bluetooth**
    - Ensure your Bluetooth dongle is properly connected to your computer.
 
+These are the Bluetooth dongles recommended and tested by Credence ID. 
+They have been verified for compatibility and performance with our solutions.
+To ensure reliable connectivity and optimal range.
+[Mini BT540](https://www.amazon.com/dp/B0DJJKV11H?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
+[Mini BT542](https://www.amazon.com/dp/B0DDLCH651?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
+
+
 2. **Download the Tap2IdWinSDK Installer**
 [Tap2iD-Installer](https://credenceid.box.com/s/lftghcrdv1nhq9ehmktqwhwcnmo0tv2r)
 
 3. **Launch the Tap2IdWinSDK Installer**
+   - Before running the installer, please ensure the device is connected to Wi-Fi with active internet access.
+     Make sure the network is not restricted by a firewall that could block downloads during the installation process
    - Double click on the installer to begin the installation process.
    - Click on "More info"
     
