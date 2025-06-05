@@ -10,7 +10,7 @@ Add the Nexus repository to the settings.xml file of your maven local repository
 
 You can create it if it does not exist, you will need to add it in Users\\(Username)\\.m2\settings.xml
 
-settings.xml
+[settings.xml](https://credenceid.box.com/s/swihn0zbrns81bwd4t8ixzlt898nnjvt)
 
 ```xml
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
