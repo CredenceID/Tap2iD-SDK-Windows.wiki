@@ -109,3 +109,9 @@ Finally, you need to link the configuration and Python files to your .NET projec
 These entries ensure that the device1.json and BluetoothBumble.py files are included in your project and copied to the output directory during the build process.
 
 That's it. Sync the project and now you should be able to access Tap2iD Windows SDK APIs.
+
+**Important:** If you plan to create and distribute your own installation package for your application, please ensure that the [Tap2IdWinSdkSetup](https://credenceid.box.com/s/7qhrnwee8m0c3vlgs7sphn0einh1tld2) is installed prior to deploying your app.
+This step is critical, as it ensures that all necessary dependencies are properly installed. Omitting this installation may result in application malfunction or limited functionality.
+
+
+
