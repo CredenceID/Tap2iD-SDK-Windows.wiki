@@ -3,8 +3,8 @@
 - **Visual Studio**: 2022 (https://visualstudio.microsoft.com/downloads/)
 - **Minimum Framework**** : Net8.0
 - **Minimum OS Version** : Windows 11
-- **Please ensure the PC is connected to Wi-Fi with active internet access.
-- **Make sure the network is not restricted by a firewall that could block downloads or installation processes.
+- **Please ensure the PC is connected to Wi-Fi with active internet access.**
+- **Make sure the network is not restricted by a firewall that could block downloads or installation processes.**
 
 ### Step 1: Add setting xml file in Maven Local repository
 
