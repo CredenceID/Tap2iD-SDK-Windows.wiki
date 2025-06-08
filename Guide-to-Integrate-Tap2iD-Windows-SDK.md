@@ -3,14 +3,14 @@
 - **Visual Studio**: 2022 (https://visualstudio.microsoft.com/downloads/)
 - **Minimum Framework**** : Net8.0
 - **Minimum OS Version** : Windows 11
+- **Please ensure the PC is connected to Wi-Fi with active internet access.
+- **Make sure the network is not restricted by a firewall that could block downloads or installation processes.
 
 ### Step 1: Add setting xml file in Maven Local repository
 
 Add the Nexus repository to the settings.xml file of your maven local repository.
 
-You can create it if it does not exist, you will need to add it in Users\\(Username)\\.m2\settings.xml
-
-[settings.xml](https://credenceid.box.com/s/swihn0zbrns81bwd4t8ixzlt898nnjvt)
+You can create it or [download](https://credenceid.box.com/s/swihn0zbrns81bwd4t8ixzlt898nnjvt) it if it does not exist, you will need to add it in Users\\(Username)\\.m2\settings.xml
 
 ```xml
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
@@ -62,6 +62,9 @@ Select "All" package source.
 ![3](https://github.com/user-attachments/assets/ba65a175-1bf2-4f08-a726-829d00841824)
 
 ### Step 3: Add the Tap2iD SDK Dependency
+
+- Before installing the Tap2iDSdk dependency, please ensure the device is connected to Wi-Fi with active internet access.
+- Make sure the network is not restricted by a firewall that could block downloads or installation processes.
 
 Browse for "Tap2iDSdk" and click on "Install".
 
