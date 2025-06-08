@@ -56,8 +56,6 @@ To ensure reliable connectivity and optimal range.
 [Tap2iD-Installer](https://credenceid.box.com/s/lftghcrdv1nhq9ehmktqwhwcnmo0tv2r)
 
 3. **Launch the Tap2IdWinSDK Installer**
-   - Before running the installer, please ensure the device is connected to Wi-Fi with active internet access.
-     Make sure the network is not restricted by a firewall that could block downloads during the installation process
    - Double click on the installer to begin the installation process.
    - Click on "More info"
     
