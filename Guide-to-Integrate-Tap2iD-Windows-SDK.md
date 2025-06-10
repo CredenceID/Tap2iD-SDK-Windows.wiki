@@ -93,23 +93,6 @@ The following package should automatically be downloaded:
 
 ![8](https://github.com/user-attachments/assets/b71938db-2559-459c-a9a0-6dd0be58c486)
 
-Finally, you need to link the configuration and Python files to your .NET project application. This can be achieved by adding the following entries to your project file (e.g., .csproj):
-
-
-```xml
-<Content Include="$(UserProfile)\.nuget\packages\bluetoothbumble\1.1.0\contentFiles\any\net8.0\device1.json" Link="device1.json">
-    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    <Pack>true</Pack>
-    <PackagePath>\</PackagePath>
-</Content>
-<Content Include="$(UserProfile)\.nuget\packages\bluetoothbumble\1.1.0\contentFiles\any\net8.0\BluetoothBumble.py" Link="BluetoothBumble.py">
-    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-	<Pack>true</Pack>
-	<PackagePath>\</PackagePath>
-</Content>
-```
-
-These entries ensure that the device1.json and BluetoothBumble.py files are included in your project and copied to the output directory during the build process.
 
 That's it. Sync the project and now you should be able to access Tap2iD Windows SDK APIs.
 
