@@ -5,6 +5,8 @@
 - **Minimum OS Version** : Windows 11
 - **Please ensure the PC is connected to Wi-Fi with active internet access.**
 - **Make sure the network is not restricted by a firewall that could block downloads or installation processes.**
+- **To ensure reliable Bluetooth connectivity and optimal range, we recommend using a Bluetooth dongle.**
+These are the Bluetooth dongles recommended and tested by Credence ID. They have been verified for compatibility and performance with our solutions. [Mini BT540](https://www.amazon.com/dp/B0DJJKV11H?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1) [Mini BT542](https://www.amazon.com/dp/B0DDLCH651?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
 
 ### Step 1: Add setting xml file in Maven Local repository
 
