@@ -1,7 +1,8 @@
 # Prerequisites
 
 1. Before proceeding with the installation of the SDK and MSIX application, ensure that **Developer Mode** is enabled on your Windows machine. This is required to allow sideloading and debugging of applications.
-2. 
+2. To ensure reliable Bluetooth connectivity and optimal range, we recommend using a Bluetooth dongle.
+These are the Bluetooth dongles recommended and tested by Credence ID. They have been verified for compatibility and performance with our solutions. [Mini BT540](https://www.amazon.com/dp/B0DJJKV11H?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1) [Mini BT542](https://www.amazon.com/dp/B0DDLCH651?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
 
 ## 🧰 Enable Developer Mode
 
@@ -95,3 +96,6 @@ To ensure reliable connectivity and optimal range.
    - If prompted, install .NET to proceed.
    - If you encounter any errors during the installation process, please contact **Credence ID support** and provide them with the log file `Tap2ID.log`, which is located in `C:\Program Files (x86)\Tap2IdWinSDKInstaller`.
 
+Connect Your Dongle via Bluetooth
+Ensure your Bluetooth dongle is properly connected to your computer.
+These are the Bluetooth dongles recommended and tested by Credence ID. They have been verified for compatibility and performance with our solutions. To ensure reliable connectivity and optimal range. [Mini BT540](https://www.amazon.com/dp/B0DJJKV11H?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1) [Mini BT542](https://www.amazon.com/dp/B0DDLCH651?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
