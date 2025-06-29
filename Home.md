@@ -14,7 +14,7 @@ Before you can start using the Tap2iD SDK, you'll need to generate a valid licen
 Before starting application development, ensure that all prerequisite software is installed on your Windows 10 or 11 PC. The installer will automatically handle the installation of all necessary SDK components.
 
 ### 4. [Integrating Tap2iD SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Integrate-Tap2iD-Windows-SDK)
-Learn how to integrate the Tap2iD SDK into your Android application. This section includes detailed instructions on adding the SDK to your project, configuring essential components, and implementing key features.
+Learn how to integrate the Tap2iD SDK into your Windows application. This section includes detailed instructions on adding the SDK to your project, configuring essential components, and implementing key features.
 
 ### 5. [Using the SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Tap2iD-SDK-API-Documentation)
 Explore the full range of functionalities offered by the Tap2iD SDK. This guide covers everything from basic operations to advanced features, helping you get the most out of your integration.
