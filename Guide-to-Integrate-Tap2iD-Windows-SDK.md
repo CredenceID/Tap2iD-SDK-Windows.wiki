@@ -1,7 +1,7 @@
 ## Prerequisites
 
 - **Visual Studio**: 2022 (https://visualstudio.microsoft.com/downloads/)
-- **Minimum Framework**** : Net8.0
+- **Minimum Framework** : Net8.0
 - **Minimum OS Version** : Windows 11
 - **Please ensure the PC is connected to Wi-Fi with active internet access.**
 - **Make sure the network is not restricted by a firewall that could block downloads or installation processes.**
