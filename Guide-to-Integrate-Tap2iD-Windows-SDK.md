@@ -5,7 +5,7 @@
 - **Minimum OS Version** : Windows 11
 - **Please ensure the PC is connected to Wi-Fi with active internet access.**
 - **Make sure the network is not restricted by a firewall that could block downloads or installation processes.**
-- **Once the Visual Studio is launched for first time select the following options and install. 
+- **Once the Visual Studio is launched for first time select the following options and install. **
 <img width="1903" height="960" alt="image (1)" src="https://github.com/user-attachments/assets/c0f9b777-6312-4a2a-bb13-4e8a3354e060" />
 
 - **To ensure reliable Bluetooth connectivity and optimal range, we recommend using a Bluetooth dongle.**
