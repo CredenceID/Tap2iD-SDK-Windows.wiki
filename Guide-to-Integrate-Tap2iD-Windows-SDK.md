@@ -102,7 +102,7 @@ The following package should automatically be downloaded:
 
 That's it. Sync the project and now you should be able to access Tap2iD Windows SDK APIs.
 
-**Important:** If you plan to create and distribute your own installation package for your application, please ensure that the [Tap2IdWinSdkSetup](https://credenceid.box.com/s/7qhrnwee8m0c3vlgs7sphn0einh1tld2) is installed prior to deploying your app.
+**Important:** If you plan to create and distribute your own installation package for your application, please ensure that the [Tap2IdWinSdkSetup](https://credenceid.box.com/s/cm2msvj7ridi80mn5z5xy7jik7y295p3) is installed prior to deploying your app.
 This step is critical, as it ensures that all necessary dependencies are properly installed. Omitting this installation may result in application malfunction or limited functionality.
 
 
