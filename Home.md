@@ -1,22 +1,19 @@
-# Welcome to the Tap2iD SDK Wiki
+# Welcome to the Tap2iD Windows SDK Wiki
 
-Welcome to the official Tap2iD SDK documentation. This resource is designed to guide you through the process of integrating the Tap2iD SDK into your applications, from onboarding with CredenceID to generating licenses and utilizing the SDK’s full capabilities.
+Welcome to the official Tap2iD Windows SDK documentation. This resource is designed to guide you through the process of integrating the Tap2iD Windows SDK into your applications, from onboarding with CredenceID to generating licenses and utilizing the SDK’s full capabilities.
 
 ## Getting Started
 
-### 1. [Onboarding with Credence ID](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Register-on-Verify-with-Credence-Portal)
+### 1. [Prerequisite: Verify with Credence Portal Registration & Key Generation](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Prerequisite:-Verify-with-Credence-Portal-Registration-&-Key-Generation)
 Begin your journey by setting up your account with CredenceID. This section provides a step-by-step guide to creating your account, and accessing analytics and transactions and generating license for the SDK.
 
-### 2. [Generating Your License Key](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Generate-License-Key)
-Before you can start using the Tap2iD SDK, you'll need to generate a valid license key. This guide walks you through the process of generating and managing your license keys to ensure seamless integration with our SDK.
-
-### 3. [Installation](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Installation)
+### 2. [Installation](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Installation)
 Before starting application development, ensure that all prerequisite software is installed on your Windows 10 or 11 PC. The installer will automatically handle the installation of all necessary SDK components.
 
-### 4. [Integrating Tap2iD SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Integrate-Tap2iD-Windows-SDK)
+### 3. [Integrating Tap2iD SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Integrate-Tap2iD-Windows-SDK)
 Learn how to integrate the Tap2iD SDK into your Windows application. This section includes detailed instructions on adding the SDK to your project, configuring essential components, and implementing key features.
 
-### 5. [Using the SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Tap2iD-SDK-API-Documentation)
+### 4. [Using the SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Tap2iD-SDK-API-Documentation)
 Explore the full range of functionalities offered by the Tap2iD SDK. This guide covers everything from basic operations to advanced features, helping you get the most out of your integration.
 
 ## Support
