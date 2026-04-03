@@ -54,7 +54,7 @@ To ensure reliable connectivity and optimal range.
 
 
 2. **Download the Tap2IdWinSDK Installer**
-[Tap2iD-Installer](https://credenceid.box.com/s/lftghcrdv1nhq9ehmktqwhwcnmo0tv2r)
+[Tap2iD-Installer](https://credenceid.box.com/s/kuhmk8vxgnpciaothsuped5xrsnpzt0e)
 
 3. **Launch the Tap2IdWinSDK Installer**
    - Double click on the installer to begin the installation process.
