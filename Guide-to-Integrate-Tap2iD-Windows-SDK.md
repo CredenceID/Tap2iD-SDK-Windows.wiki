@@ -111,3 +111,16 @@ This step is critical, as it ensures that all necessary dependencies are properl
 ### SDK APIs (mDoc + PDF417)
 
 Once integrated, see **[Using the SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Tap2iD-SDK-API-Documentation)** for the API reference. From version **2.2.0**, the SDK adds **PDF417 driver's-license barcode verification** (`VerifyPdf417Async`) alongside mDoc verification — including document-expiry attestation and CA / NY / VA cryptographic authenticity checks.
+
+### Windows SDK projection version (NETSDK1148)
+
+The SDK targets `net8.0-windows10.0.19041.0`. Set an explicit `WindowsSdkPackageVersion` in your app's `.csproj` so the reference resolves on the .NET 8 SDK:
+
+```xml
+<PropertyGroup>
+  <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+  <WindowsSdkPackageVersion>10.0.19041.57</WindowsSdkPackageVersion>
+</PropertyGroup>
+```
+
+If you see **NETSDK1148** — *"a referenced assembly was compiled using a newer version of Microsoft.Windows.SDK.NET.dll"* — this pin resolves it (alternatively, update to a newer .NET SDK).
