@@ -124,3 +124,59 @@ The SDK targets `net8.0-windows10.0.19041.0`. Set an explicit `WindowsSdkPackage
 ```
 
 If you see **NETSDK1148** — *"a referenced assembly was compiled using a newer version of Microsoft.Windows.SDK.NET.dll"* — this pin resolves it (alternatively, update to a newer .NET SDK).
+
+### Package dependencies (v2.2.0)
+
+Installing **`Tap2iDSdk 2.2.0`** pulls the following packages automatically:
+
+| Package | Version |
+|---|---|
+| **Tap2iDSdk** (install this) | **2.2.0** |
+| Tap2iDBluetoothCommon | 1.3.0 |
+| BluetoothBumble | 1.2.2 |
+| BluetoothESP32 | 1.1.0 |
+| BluetoothWinUI | 1.2.0 |
+| BluetoothP35 | 1.0.0 |
+| Logging | 1.3.0 |
+
+`Tap2iDSdk.HidAtom 1.0.0` is a separate, optional add-on (only if you need HID/AtID) and is **not** pulled in by `Tap2iDSdk`. The PDF417 classifier is **statically linked** into the SDK, so it is **not** a NuGet dependency you need to restore.
+
+```mermaid
+graph TD
+  SDK["Tap2iDSdk 2.2.0"]
+
+  subgraph credence["Credence ID packages"]
+    Common["Tap2iDBluetoothCommon 1.3.0"]
+    Bumble["BluetoothBumble 1.2.2"]
+    ESP32["BluetoothESP32 1.1.0"]
+    WinUI["BluetoothWinUI 1.2.0"]
+    P35["BluetoothP35 1.0.0"]
+    Logging["Logging 1.3.0"]
+  end
+
+  subgraph thirdparty["Third-party"]
+    IKVM["IKVM.Maven.Sdk 1.8.2"]
+    JSON["Newtonsoft.Json 13.0.3"]
+    PCSC1["PCSC.Iso7816 7.0.0"]
+    PCSC2["PCSC.Reactive 7.0.0"]
+    MGMT["System.Management 9.0.0-preview"]
+    HTTP["System.Net.Http.Json 8.0.0"]
+  end
+
+  SDK --> Common
+  SDK --> Bumble
+  SDK --> ESP32
+  SDK --> WinUI
+  SDK --> P35
+  SDK --> Logging
+  SDK --> IKVM
+  SDK --> JSON
+  SDK --> PCSC1
+  SDK --> PCSC2
+  SDK --> MGMT
+  SDK --> HTTP
+
+  Classifier["CredenceID.Classifier 3.0.0 — statically linked, not a NuGet dependency"]
+  SDK -. embedded .-> Classifier
+  HidAtom["Tap2iDSdk.HidAtom 1.0.0 — optional add-on, not pulled by Tap2iDSdk"]
+```
