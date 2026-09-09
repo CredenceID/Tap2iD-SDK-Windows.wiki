@@ -261,3 +261,84 @@ if (auth.ValidationErrors.Count > 0)
 }
 
 ```
+
+#### Step 6: Verify a PDF417 Barcode (Physical Driver's License)
+
+In addition to mobile documents, the SDK verifies the **PDF417 barcode** on the back of a physical AAMVA driver's license / ID. Capture the raw barcode string — from a camera decode, an HID / keyboard-wedge scanner, or a dedicated barcode reader — and pass it to `VerifyPdf417Async`. An AAMVA payload starts with the compliance indicator `@`, which is a convenient way to route a scanned value to PDF417 vs. mDoc engagement.
+
+```cs
+/// <summary>
+/// Verifies a PDF417 driver's-license barcode.
+/// </summary>
+/// <param name="request">Wraps the raw AAMVA PDF417 string.</param>
+/// <returns>A Pdf417VerificationResult with the verdict, extracted fields, crypto status and attestations.</returns>
+public Task<Pdf417VerificationResult> VerifyPdf417Async(Pdf417VerificationRequest request);
+
+public record Pdf417VerificationRequest(string Pdf417Value);
+```
+
+**Result structure**
+
+```cs
+public record Pdf417VerificationResult(
+    Pdf417Verdict Verdict,                          // Real | Fake | Suspicious | Error
+    int ConfidenceLevel,                            // 0 - 100
+    string? StateCode,                              // e.g. "CA"; null if unparseable
+    IReadOnlyDictionary<string, object?> Fields,    // ISO mDL attribute names -> values
+    IReadOnlyList<Pdf417ValidationError> Errors,    // Code + Message
+    Pdf417CryptoResult Crypto,                      // cryptographic authenticity (CA / NY / VA)
+    Pdf417Attestations Attestations                 // profile-driven attestations
+);
+
+public enum Pdf417Verdict { Real, Fake, Suspicious, Error }
+
+public record Pdf417CryptoResult(
+    string Authority,   // e.g. "CA_DMV", "NY_DMV", "VA_DMV"
+    bool Checked,       // true when a signature check was evaluated
+    bool Verified,      // true when the signature is valid (card cryptographically authentic)
+    string? Detail
+);
+
+public record Pdf417ValidationError(int Code, string Message);   // codes below 5000 are warnings, not failures
+
+public record Pdf417Attestations(
+    bool DocumentExpired = false,        // true when the document's expiry date is strictly before today
+    bool? AgeAttestationPassed = null    // holder meets the configured minimum age; null if not requested
+);
+```
+
+**Example**
+
+```cs
+try
+{
+    var result = await verifier.VerifyPdf417Async(new Pdf417VerificationRequest(barcode));
+
+    Console.WriteLine($"Verdict: {result.Verdict} ({result.ConfidenceLevel}%)  State: {result.StateCode}");
+
+    // Cryptographic authenticity (supported issuing authorities: CA, NY, VA)
+    if (result.Crypto.Checked)
+        Console.WriteLine($"Crypto ({result.Crypto.Authority}): {(result.Crypto.Verified ? "VERIFIED" : "NOT verified")}");
+
+    // Document-expiry attestation (evaluated when the active profile requests the expiry field)
+    if (result.Attestations.DocumentExpired)
+        Console.WriteLine("Document is EXPIRED");
+
+    // Extracted fields (ISO mDL attribute names, e.g. family_name, given_name, birth_date, expiry_date)
+    foreach (var field in result.Fields)
+        Console.WriteLine($"{field.Key}: {field.Value}");
+
+    // Errors / warnings (codes below 5000 are informational warnings, not failures)
+    foreach (var err in result.Errors)
+        Console.WriteLine($"[{err.Code}] {err.Message}");
+}
+catch (Pdf417ImplException ex)
+{
+    Console.WriteLine($"PDF417 error [{ex.Error}]: {ex.Message}");
+}
+```
+
+**Notes**
+- The verdict is independent of expiry: an authentic but expired card is still `Real`, with expiry surfaced via `Attestations.DocumentExpired`.
+- `Verdict.Error` is returned for a blank / non-AAMVA payload, or when the SDK has not been initialized (`InitSdk`).
+- The document-expiry attestation is evaluated only when the active profile requests the document's expiry field.

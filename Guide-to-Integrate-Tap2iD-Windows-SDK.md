@@ -107,3 +107,7 @@ This step is critical, as it ensures that all necessary dependencies are properl
 
 
 
+
+### SDK APIs (mDoc + PDF417)
+
+Once integrated, see **[Using the SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Tap2iD-SDK-API-Documentation)** for the API reference. From version **2.2.0**, the SDK adds **PDF417 driver's-license barcode verification** (`VerifyPdf417Async`) alongside mDoc verification — including document-expiry attestation and CA / NY / VA cryptographic authenticity checks.
