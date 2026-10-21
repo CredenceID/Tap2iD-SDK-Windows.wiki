@@ -114,43 +114,43 @@ Once integrated, see **[Using the SDK](https://github.com/CredenceID/Tap2iD-SDK-
 
 ### Windows SDK projection version (NETSDK1148)
 
-The SDK targets `net8.0-windows10.0.19041.0`. Set an explicit `WindowsSdkPackageVersion` in your app's `.csproj` so the reference resolves on the .NET 8 SDK:
+From version **2.3.0** the SDK targets `net8.0-windows10.0.22000.0` and requires **Windows 11 (build 22000) or later**; Windows 10 is no longer supported. Set an explicit `WindowsSdkPackageVersion` in your app's `.csproj` so the reference resolves on the .NET 8 SDK, and set your package's minimum version to `10.0.22000.0`:
 
 ```xml
 <PropertyGroup>
-  <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
-  <WindowsSdkPackageVersion>10.0.19041.57</WindowsSdkPackageVersion>
+  <TargetFramework>net8.0-windows10.0.22000.0</TargetFramework>
+  <WindowsSdkPackageVersion>10.0.22000.57</WindowsSdkPackageVersion>
 </PropertyGroup>
 ```
 
 If you see **NETSDK1148** — *"a referenced assembly was compiled using a newer version of Microsoft.Windows.SDK.NET.dll"* — this pin resolves it (alternatively, update to a newer .NET SDK).
 
-### Package dependencies (v2.2.0)
+### Package dependencies (v2.3.0)
 
-Installing **`Tap2iDSdk 2.2.0`** pulls the following packages automatically:
+Installing **`Tap2iDSdk 2.3.0`** pulls the following packages automatically:
 
 | Package | Version |
 |---|---|
-| **Tap2iDSdk** (install this) | **2.2.0** |
-| Tap2iDBluetoothCommon | 1.3.0 |
-| BluetoothBumble | 1.2.2 |
-| BluetoothESP32 | 1.1.0 |
-| BluetoothWinUI | 1.2.0 |
-| BluetoothP35 | 1.0.0 |
+| **Tap2iDSdk** (install this) | **2.3.0** |
+| Tap2iDBluetoothCommon | 1.4.0 |
+| BluetoothBumble | 1.2.3 |
+| BluetoothESP32 | 1.1.1 |
+| BluetoothWinUI | 1.3.0 |
+| BluetoothP35 | 1.0.1 |
 | Logging | 1.3.0 |
 
-`Tap2iDSdk.HidAtom 1.0.0` is a separate, optional add-on (only if you need HID/AtID) and is **not** pulled in by `Tap2iDSdk`. The PDF417 classifier is **statically linked** into the SDK, so it is **not** a NuGet dependency you need to restore.
+`Tap2iDSdk.HidAtom 1.1.0` is a separate, optional add-on (only if you use an Access-IS ATOM / ATOM3K reader; the ATOM3K requires ADRS 6.0.0.4 or later) and is **not** pulled in by `Tap2iDSdk`. The PDF417 classifier is **statically linked** into the SDK, so it is **not** a NuGet dependency you need to restore.
 
 ```mermaid
 graph TD
-  SDK["Tap2iDSdk 2.2.0"]
+  SDK["Tap2iDSdk 2.3.0"]
 
   subgraph credence["Credence ID packages"]
-    Common["Tap2iDBluetoothCommon 1.3.0"]
-    Bumble["BluetoothBumble 1.2.2"]
-    ESP32["BluetoothESP32 1.1.0"]
-    WinUI["BluetoothWinUI 1.2.0"]
-    P35["BluetoothP35 1.0.0"]
+    Common["Tap2iDBluetoothCommon 1.4.0"]
+    Bumble["BluetoothBumble 1.2.3"]
+    ESP32["BluetoothESP32 1.1.1"]
+    WinUI["BluetoothWinUI 1.3.0"]
+    P35["BluetoothP35 1.0.1"]
     Logging["Logging 1.3.0"]
   end
 

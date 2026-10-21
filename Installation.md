@@ -6,22 +6,7 @@ These are the Bluetooth dongles recommended and tested by Credence ID. They have
 
 ## 🧰 Enable Developer Mode
 
-### On Windows 10
-
-1. **Open Settings**:
-   - Press `Win + I` or click the **Start** menu and select **Settings**.
-
-2. **Go to Update & Security**:
-   - Click on **Update & Security**.
-
-3. **Open For Developers**:
-   - In the left pane, click **For developers**.
-
-4. **Enable Developer Mode**:
-   - Under "Use developer features", select **Developer mode**.
-   - Click **Yes** when prompted to confirm.
-
-### On Windows 11
+### On Windows 11 (build 22000 or later)
 
 1. **Open Settings**:
    - Press `Win + I` or click **Start > Settings**.
