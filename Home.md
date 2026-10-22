@@ -8,7 +8,7 @@ Welcome to the official Tap2iD Windows SDK documentation. This resource is desig
 Begin your journey by setting up your account with CredenceID. This section provides a step-by-step guide to creating your account, and accessing analytics and transactions and generating license for the SDK.
 
 ### 2. [Installation](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Installation)
-Before starting application development, ensure that all prerequisite software is installed on your Windows 11 PC (build 22000 or later; Windows 10 is not supported from SDK 2.3.0). The installer will automatically handle the installation of all necessary SDK components.
+Before starting application development, ensure that all prerequisite software is installed on your Windows 11 PC (build 22000 or later; Windows 10 is not supported from SDK 2.3.0). The installer sets up the Bumble BLE dongle (Python runtime, dongle driver and configuration), so it is only needed if you use a Bumble dongle; with the PC's built-in Bluetooth, no installer is needed.
 
 ### 3. [Integrating Tap2iD SDK](https://github.com/CredenceID/Tap2iD-SDK-Windows/wiki/Guide-to-Integrate-Tap2iD-Windows-SDK)
 Learn how to integrate the Tap2iD SDK into your Windows application. This section includes detailed instructions on adding the SDK to your project, configuring essential components, and implementing key features.

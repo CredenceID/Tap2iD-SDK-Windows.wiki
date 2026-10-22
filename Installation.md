@@ -1,7 +1,7 @@
 # Prerequisites
 
 1. Before proceeding with the installation of the SDK and MSIX application, ensure that **Developer Mode** is enabled on your Windows machine. This is required to allow sideloading and debugging of applications.
-2. To ensure reliable Bluetooth connectivity and optimal range, we recommend using a Bluetooth dongle.
+2. The SDK works with the PC's built-in Bluetooth adapter or with a Bumble BLE dongle (see [Bumble dongle or built-in Bluetooth?](#bumble-dongle-or-built-in-bluetooth) below). To ensure reliable Bluetooth connectivity and optimal range, we recommend using a Bluetooth dongle.
 These are the Bluetooth dongles recommended and tested by Credence ID. They have been verified for compatibility and performance with our solutions. [Mini BT540](https://www.amazon.com/dp/B0DJJKV11H?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1) [Mini BT542](https://www.amazon.com/dp/B0DDLCH651?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
 
 ## 🧰 Enable Developer Mode
@@ -24,6 +24,13 @@ These are the Bluetooth dongles recommended and tested by Credence ID. They have
 > ⚠️ Enabling Developer Mode allows your device to install apps from any source and is necessary for development and testing purposes.
 
 ---
+
+## Bumble dongle or built-in Bluetooth?
+
+- **Bumble BLE dongle:** run the installer below. It installs the Python runtime and the dongle driver, and writes the SDK configuration for the dongle it finds.
+- **The PC's built-in Bluetooth only:** the installer is not needed. From SDK 2.3.0, when no supported dongle is attached, the SDK uses the built-in adapter automatically, provided it supports Bluetooth Low Energy and the peripheral role. Install your application's MSIX directly.
+  - With SDK 2.3.0, also create `Documents\Tap2iD\config.json` containing `{ "Framework": 1 }`. Without it, the Bluetooth status check at SDK initialization looks for the Bumble Python runtime and reports an error, even though transactions work over the built-in Bluetooth. A later SDK version removes the need for this file.
+  - Some built-in adapters cannot advertise while Bluetooth headphones are connected: disconnect them, or use a dongle.
 
 # Installation
 
